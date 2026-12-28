@@ -2,13 +2,13 @@
 
 *The One who saves your screen.*
 
-A quiet, Matrix-inspired code rain renderer for macOS, written in Objective-C and Metal.
+**Matrix-inspired code rain for agentic workflows on macOS.** I wanted the look of a screen saver without locking my Mac while my AI agents worked in the background.
 
 [![Mirrored green characters falling in staggered columns on black](Preview/rain.gif)](Preview/rain.mp4)
 
 [Full 12-second preview](Preview/rain.mp4) · 1440 × 810 · 12 fps
 
-I wanted a little green rain on my monitors while my AI agents worked in the background. I liked the effect enough to share the part that draws it.
+On my Mac, a separate app displays the rain over the desktop. In my tests, an agent kept reading the app’s status while the animation ran. This repository contains the Objective-C and Metal renderer behind that effect, along with an offscreen demo.
 
 Look closely at one character. It stays in place while the light moves down the column. Each column has its own clock, and the faint glow around each character comes from a second, blurred copy of the glyph.
 
