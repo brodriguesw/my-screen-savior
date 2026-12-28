@@ -46,3 +46,11 @@ If you work with a coding agent, try this prompt.
 - [CodeRain.h](Sources/CodeRain.h) exposes the drawing interface. Pass a Metal drawable for onscreen rendering or `nil` to wait for an offscreen frame.
 
 The sample in [Tests/Render.m](Tests/Render.m) renders to a BGRA texture. The project ships as source code and a preview, without a macOS `.saver` installer.
+
+## License
+
+Copyright © 2026 Bruno Rodrigues.
+
+The [MIT License](LICENSE) covers the source code and documentation in this repository.
+
+**The [animated GIF](Preview/rain.gif) and [preview video](Preview/rain.mp4) are excluded from the MIT License.**
